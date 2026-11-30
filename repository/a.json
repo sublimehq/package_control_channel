@@ -2048,7 +2048,11 @@
 			"details": "https://github.com/daniel-dara/ASPComment",
 			"releases": [
 				{
-					"sublime_text": "*",
+					"sublime_text": "<3000",
+					"tags": "st2-"
+				},
+				{
+					"sublime_text": ">=3000",
 					"tags": true
 				}
 			]

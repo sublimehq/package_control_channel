@@ -3306,18 +3306,6 @@
 			]
 		},
 		{
-			"name": "pythonREPL",
-			"details": "https://github.com/Gabriel-p/pythonREPL",
-			"labels": ["python", "repl"],
-			"releases": [
-				{
-					"sublime_text": ">=4107",
-					"platforms": ["linux"],
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Pytest Snippets",
 			"details": "https://github.com/sloria/sublime-pytest-snippets",
 			"labels": ["snippets"],
@@ -3609,6 +3597,18 @@
 				}
 			]
 		},
+        {
+            "name": "pythonREPL",
+            "details": "https://github.com/Gabriel-p/pythonREPL",
+            "labels": ["python", "repl"],
+            "releases": [
+                {
+                    "sublime_text": ">=4107",
+                    "platforms": ["linux"],
+                    "tags": true
+                }
+            ]
+        },
 		{
 			"name": "PythonStautsBarShowSymbol",
 			"details": "https://github.com/scriptkitz/PythonStautsBarShowSymbol",

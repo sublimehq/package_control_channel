@@ -3070,15 +3070,6 @@
 			]
 		},
 		{
-			"details": "https://github.com/Kentzo/SortLinesByColumn",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "SortJson",
 			"details": "https://github.com/derek3e01/Sublime-Text-SortJson",
 			"labels": ["json", "jsonc", "sort", "formatting"],
@@ -3088,6 +3079,15 @@
 					"sublime_text": ">=4000",
 					"platforms": ["osx", "windows", "linux"],
 					"tags": true
+				}
+			]
+		},
+		{
+			"details": "https://github.com/Kentzo/SortLinesByColumn",
+			"releases": [
+				{
+					"sublime_text": "<3000",
+					"branch": "master"
 				}
 			]
 		},

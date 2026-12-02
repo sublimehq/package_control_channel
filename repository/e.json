@@ -870,10 +870,15 @@
 		},
 		{
 			"name": "EML (E-Mail)",
-			"labels": ["language syntax", "eml", "email", "mail", "mime", "e-mail", "msg", "mbx", "mboxz"].
+			"labels": ["language syntax", "eml", "email", "mail", "mime", "e-mail", "msg", "mbx", "mboxz"],
 			"details": "https://github.com/mariozaizar/email.sublime-syntax",
 			"author": "Mario Zaizar",
 			"releases": [
+				{
+					"base": "https://github.com/mariozaizar/eml-tmLanguage",
+					"sublime_text": "<4143",
+					"tags": true
+				},
 				{
 					"sublime_text": ">=4143",
 					"tags": true

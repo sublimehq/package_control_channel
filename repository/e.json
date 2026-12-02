@@ -870,7 +870,7 @@
 		},
 		{
 			"name": "EML (E-Mail)",
-			"labels": ["language syntax", "eml", "email", "mail", "e-mail", "bat", "msg", "mbx", "mboxz"],
+			"labels": ["language syntax", "eml", "email", "mail", "mime", "e-mail", "msg", "mbx", "mboxz"].
 			"details": "https://github.com/mariozaizar/email.sublime-syntax",
 			"author": "Mario Zaizar",
 			"releases": [

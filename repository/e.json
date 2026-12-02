@@ -870,12 +870,17 @@
 		},
 		{
 			"name": "EML (E-Mail)",
-			"labels": ["language syntax", "eml", "email", "mail", "mime", "e-mail", "rfc2045", "rfc2046", "rfc2047", "rfc4288", "rfc4289", "rfc2049"],
-			"details": "https://github.com/mariozaizar/eml-tmLanguage",
+			"labels": ["language syntax", "eml", "email", "mail", "mime", "e-mail", "msg", "mbx", "mboxz"],
+			"details": "https://github.com/mariozaizar/email.sublime-syntax",
 			"author": "Mario Zaizar",
 			"releases": [
 				{
-					"sublime_text": "*",
+					"base": "https://github.com/mariozaizar/eml-tmLanguage",
+					"sublime_text": "<4143",
+					"tags": true
+				},
+				{
+					"sublime_text": ">=4143",
 					"tags": true
 				}
 			]

@@ -1888,6 +1888,17 @@
 			]
 		},
 		{
+			"name": "LspDirIsolate",
+			"details": "https://github.com/weilonger/LspDirIsolate",
+			"labels": ["ruby", "utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Lua Dev",
 			"details": "https://github.com/rorydriscoll/LuaSublime",
 			"labels": ["language syntax", "lua"],

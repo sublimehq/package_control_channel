@@ -369,6 +369,17 @@
 			]
 		},
 		{
+			"name": "One Dark Classic",
+			"details": "https://github.com/navarasu/onedark-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "One Dark Material - Theme",
 			"details": "https://github.com/huszerldani/OneDarkMaterial",
 			"releases": [

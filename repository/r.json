@@ -926,6 +926,20 @@
 			]
 		},
 		{
+			"name": "Refine",
+			"details": "https://github.com/refine-sh/refine-sublime",
+			"author": "Runju Huang",
+			"homepage": "https://refine.sh",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"platforms": ["osx"],
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Reform",
 			"details": "https://github.com/Suor/sublime-reform",
 			"labels": ["formatting"],

@@ -3292,17 +3292,6 @@
 			]
 		},
 		{
-			"name": "SPARC Assembly",
-			"details": "https://github.com/ProtractorNinja/SPARC-sublime",
-			"labels": ["language syntax"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "SPARQL",
 			"details": "https://github.com/patchspace/sparql-sublime",
 			"labels": ["language syntax"],
@@ -5425,17 +5414,6 @@
 			"releases": [
 				{
 					"sublime_text": ">3000",
-					"tags": true
-				}
-			]
-		},
-		{
-			"name": "SumoSwissKnife",
-			"details": "https://github.com/scrummastermind/SumoSwissKnife",
-			"labels": ["language syntax", "sumo"],
-			"releases": [
-				{
-					"sublime_text": ">=3092",
 					"tags": true
 				}
 			]

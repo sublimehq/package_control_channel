@@ -359,17 +359,6 @@
 			]
 		},
 		{
-			"name": "Papyrus Assembly",
-			"details": "https://github.com/Cipscis/Papyrus_Assembly",
-			"labels": ["language syntax"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "Paradox",
 			"details": "https://github.com/taw/sublime-paradox",
 			"labels": ["language syntax"],

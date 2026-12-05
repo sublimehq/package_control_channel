@@ -24,17 +24,6 @@
 			]
 		},
 		{
-			"name": "Baan",
-			"details": "https://github.com/masal/SublimeBaan",
-			"labels": ["formatting", "language syntax", "snippets"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Babel",
 			"details": "https://github.com/babel/babel-sublime",
 			"labels": ["language syntax", "javascript"],

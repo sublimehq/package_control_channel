@@ -716,6 +716,18 @@
 			]
 		},
 		{
+			"name": "Paymos",
+			"details": "https://github.com/Paymos-labs/sublime-paymos",
+			"homepage": "https://paymos.io",
+			"labels": ["payments", "webhooks", "snippets", "api"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "PDB Finder",
 			"details": "https://github.com/aleGpereira/sublime-pdb-finder",
 			"releases": [

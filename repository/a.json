@@ -2076,6 +2076,17 @@
 			]
 		},
 		{
+			"name": "AssetFeed",
+			"details": "https://github.com/assetfeed/sublime-assetfeed",
+			"labels": ["ai", "text", "writing"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "AssistantAI",
 			"details": "https://github.com/kanutron/AssistantAI",
 			"labels": ["assistant", "completions", "chat", "ai", "gpt", "python"],

@@ -174,11 +174,11 @@
 			]
 		},
 		{
-       		"name": "Naysayer",
-       		"details": "https://github.com/bradleysmith/naysayer-sublime",
-       		"labels": ["theme", "color scheme"],
-       		"releases": [{ "sublime_text": ">=4000", "tags": true }]
-   		},
+			"name": "Naysayer",
+			"details": "https://github.com/bradleysmith/naysayer-sublime",
+ 			"labels": ["theme", "color scheme"],
+			"releases": [{ "sublime_text": ">=4000", "tags": true }]
+		},
 		{
 			"details": "https://github.com/ssddanbrown/Nbspr",
 			"releases": [

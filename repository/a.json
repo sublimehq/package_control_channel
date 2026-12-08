@@ -757,6 +757,18 @@
 			]
 		},
 		{
+			"name": "AllSwap Address Validator",
+			"details": "https://github.com/1138014573/sublime-allswap-validator",
+			"homepage": "https://allswap.io/tools/address-validator",
+			"labels": ["crypto", "security", "validation"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Alpen Color Scheme",
 			"details": "https://github.com/luxelego/alpen_color_scheme",
 			"labels": ["color scheme"],

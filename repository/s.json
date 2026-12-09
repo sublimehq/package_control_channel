@@ -1395,6 +1395,17 @@
 			]
 		},
 		{
+			"name": "ShotLedger",
+			"details": "https://github.com/shipandsail/ShotLedger",
+			"labels": ["health", "log", "medication"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "shoulda-matchers Snippets",
 			"details": "https://github.com/maxehmookau/shoulda-matchers-snippets",
 			"releases": [
@@ -2799,16 +2810,6 @@
 			"releases": [
 				{
 					"tags": true
-				}
-			]
-		},
-		{
-			"name": "SPARC Assembly",
-			"details": "https://github.com/ProtractorNinja/SPARC-sublime",
-			"labels": ["language syntax"],
-			"releases": [
-				{
-					"branch": "master"
 				}
 			]
 		},
@@ -4578,16 +4579,6 @@
 		{
 			"name": "SummitLinter",
 			"details": "https://github.com/corvisa/SummitLinter",
-			"releases": [
-				{
-					"tags": true
-				}
-			]
-		},
-		{
-			"name": "SumoSwissKnife",
-			"details": "https://github.com/scrummastermind/SumoSwissKnife",
-			"labels": ["language syntax", "sumo"],
 			"releases": [
 				{
 					"tags": true

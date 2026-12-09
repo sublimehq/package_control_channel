@@ -1259,6 +1259,17 @@
 			]
 		},
 		{
+			"name": "Humalis",
+			"details": "https://github.com/emch04/humalis-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Hungry Backspace",
 			"details": "https://github.com/xdrop/Hungry-Backspace",
 			"labels": ["hungry", "backspace", "indentation", "spacing", "delete", "line"],

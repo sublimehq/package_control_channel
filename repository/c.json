@@ -239,6 +239,17 @@
 			]
 		},
 		{
+			"name": "CalorieMath",
+			"details": "https://github.com/shipandsail/CalorieMath",
+			"labels": ["nutrition", "calculator", "health"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Can I Use",
 			"details": "https://github.com/Azd325/sublime-text-caniuse",
 			"labels": ["caniuse"],
@@ -2128,7 +2139,7 @@
 			"donate": "https://github.com/sponsors/yaroslavyaroslav",
 			"releases": [
 				{
-					"sublime_text": ">=4050",
+					"sublime_text": ">=4205",
 					"tags": true
 				}
 			]
@@ -2483,6 +2494,17 @@
 			"releases": [
 				{
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Color Scheme - Steadfast",
+			"details": "https://github.com/ello-lithuania/sublime-steadfast-color-schemes",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
 				}
 			]
 		},
@@ -3243,6 +3265,18 @@
 			]
 		},
 		{
+			"name": "Converter Studio",
+			"details": "https://github.com/tariksucu/sublime-converter-studio",
+			"homepage": "https://converter.studio",
+			"labels": ["convert", "utilities", "pdf", "markdown", "image", "video"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ConvertFullHalfWidth",
 			"details": "https://github.com/naoyukik/SublimeConvertFullHalfWidth",
 			"labels": ["japanese", "zenkaku", "hankaku"],
@@ -3393,6 +3427,17 @@
 			"details": "https://github.com/kyamaguchi/CopyPasteKiller",
 			"releases": [
 				{
+					"tags": true
+				}
+			]
+		},
+		{
+			"name": "Copy Path",
+			"details": "https://github.com/madmaxohyeah/sublime-copy-path",
+			"labels": ["utilities", "clipboard", "json", "yaml", "xml"],
+			"releases": [
+				{
+					"sublime_text": ">=4215",
 					"tags": true
 				}
 			]

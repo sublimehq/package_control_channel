@@ -1869,6 +1869,15 @@
 			]
 		},
 		{
+			"name": "RTL Preview",
+			"details": "https://github.com/itszux/RTLPreview",
+			"releases": [
+				{
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RTL To Dialog",
 			"details": "https://github.com/mohammad6006/RTLtoDialog",
 			"releases": [

@@ -63,6 +63,17 @@
 			]
 		},
 		{
+			"name": "ABD11A Color Scheme",
+			"details": "https://github.com/abd11a/ABD11A",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=4215",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Abella",
 			"details": "https://github.com/JimmyZJX/SublimeAbella",
 			"labels": ["language syntax", "proof assistant"],

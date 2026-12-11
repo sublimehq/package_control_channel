@@ -5452,6 +5452,16 @@
 			]
 		},
 		{
+			"name": "SupaBird",
+			"details": "https://github.com/Farid18baku/sublime-supabird",
+			"releases": [
+				{
+					"sublime_text": ">=4050",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Super Ant",
 			"details": "https://github.com/aphex/SuperAnt",
 			"releases": [

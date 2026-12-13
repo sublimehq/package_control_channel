@@ -2736,10 +2736,16 @@
 		},
 		{
 			"name": "Move By Paragraph",
-			"details": "https://github.com/xsleonard/sublime-MoveByParagraph",
+			"details": "https://github.com/davidhcefx/sublime-MoveByParagraph",
+			"labels": ["code navigation", "text navigation"],
 			"releases": [
 				{
-					"sublime_text": "*",
+					"base": "https://github.com/xsleonard/sublime-MoveByParagraph",
+					"sublime_text": "<4000",
+					"tags": true
+				},
+				{
+					"sublime_text": ">=4000",
 					"tags": true
 				}
 			]

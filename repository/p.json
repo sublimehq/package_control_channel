@@ -1839,6 +1839,17 @@
 			]
 		},
 		{
+			"name": "Plumlang",
+			"details": "https://github.com/plumlang/sublime-plum",
+			"labels": ["language syntax", "build system"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Pluto",
 			"details": "https://github.com/PlutoLang/Syntax-Highlighting",
 			"labels": ["language syntax"],

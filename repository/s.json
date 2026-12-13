@@ -4635,21 +4635,26 @@
 		{
 			"name": "Sublime Tutor",
 			"details": "https://github.com/jaipandya/SublimeTutor",
+			"labels": ["tutorial", "keymap", "key binding"],
 			"releases": [
 				{
-					"sublime_text": ">=3000",
+					"sublime_text": "3000 - 3999",
 					"platforms": "osx",
 					"tags": "osx-"
 				},
 				{
-					"sublime_text": ">=3065",
+					"sublime_text": "3065 - 3999",
 					"platforms": "windows",
 					"tags": "win-"
 				},
 				{
-					"sublime_text": ">=3000",
+					"sublime_text": "3000 - 3999",
 					"platforms": "linux",
 					"tags": "linux-"
+				},
+				{
+					"sublime_text": ">=4000",
+					"tags": true
 				}
 			]
 		},

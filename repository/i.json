@@ -1081,6 +1081,17 @@
 			]
 		},
 		{
+			"name": "InvoiceSheetLite",
+			"details": "https://github.com/bailey3039/invoicesheet-lite-sublime",
+			"labels": ["automation", "text manipulation"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Io Language",
 			"details": "https://github.com/yangsu/sublime-io",
 			"labels": ["language syntax"],

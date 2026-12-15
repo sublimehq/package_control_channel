@@ -2786,6 +2786,18 @@
 			]
 		},
 		{
+			"name": "Autotouch",
+			"details": "https://github.com/Autotouch-AI/sublime-autotouch",
+			"homepage": "https://www.autotouch.ai",
+			"labels": ["crm", "sales", "api", "productivity"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "AutoUpdateSourceHeader",
 			"details": "https://github.com/Harurow/sublime_autoupdatesourceheader",
 			"releases": [

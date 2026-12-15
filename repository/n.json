@@ -914,6 +914,18 @@
 			]
 		},
 		{
+			"name": "Nodecode",
+			"details": "https://github.com/nodecode-ai/nodecode-sublime",
+			"homepage": "https://nodecode.ai/",
+			"labels": ["ai", "llm", "security", "coding", "chat"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "NodeEval",
 			"details": "https://github.com/mediaupstream/SublimeText-NodeEval",
 			"releases": [

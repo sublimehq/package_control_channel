@@ -313,6 +313,27 @@
 			]
 		},
 		{
+			"details": "https://github.com/Jawuilp/DataCrag",
+			"labels": [
+				"sql",
+				"sqlite",
+				"database",
+				"json",
+				"csv",
+				"tsv",
+				"formatter",
+				"pretty",
+				"rainbow",
+				"data"
+			],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Dataiku",
 			"details": "https://github.com/jereze/DataikuSublimeText",
 			"releases": [

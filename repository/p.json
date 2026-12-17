@@ -726,6 +726,17 @@
 			]
 		},
 		{
+			"name": "PdfPane",
+			"details": "https://github.com/qwerdenkerXD/Sublime-PdfPane",
+			"labels": ["pdf", "tex", "latex", "synctex"],
+			"releases": [
+				{
+					"sublime_text": ">=4213",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "PDML",
 			"details": "https://github.com/tajmone/Sublime-PDML",
 			"labels": ["language syntax"],

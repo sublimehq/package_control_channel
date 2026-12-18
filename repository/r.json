@@ -2008,6 +2008,18 @@
 			]
 		},
 		{
+			"name": "Rosewood Theme",
+			"details": "https://github.com/Rosewood-Theme/rosewood-theme-sublime",
+			"author": "Kate Salesin",
+			"labels": ["color scheme", "theme", "dark", "light"],
+			"releases": [
+				{
+					"sublime_text": ">=3153",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Roy",
 			"details": "https://github.com/joneshf/sublime-roy",
 			"labels": ["language syntax"],

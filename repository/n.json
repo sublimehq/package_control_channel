@@ -1147,6 +1147,17 @@
 			]
 		},
 		{
+			"name": "NOTT Color Scheme",
+			"details": "https://github.com/nott-theme/sublime-text",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Nova Framework Snippets",
 			"details": "https://github.com/nova-framework/Nova-Framework-Snippets",
 			"labels": ["snippets"],

@@ -1080,6 +1080,17 @@
 			]
 		},
 		{
+			"name": "Writerly",
+			"details": "https://github.com/vistuleB/writerly-sublime",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Writing Color Scheme",
 			"details": "https://github.com/kmisiunas/sublime-writing-color-scheme",
 			"labels": ["color scheme"],

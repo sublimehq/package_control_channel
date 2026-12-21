@@ -2622,6 +2622,18 @@
 			]
 		},
 		{
+			"name": "ColdChainCsvAudit",
+			"details": "https://github.com/wumuzi918-del/ColdChainCsvAudit",
+			"homepage": "https://imagetoexcel.io/",
+			"labels": ["csv", "linting", "utilities"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/SublimeText/ColdFusion",
 			"labels": ["language syntax"],
 			"releases": [

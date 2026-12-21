@@ -1122,6 +1122,17 @@
 			]
 		},
 		{
+			"name": "RememberScroll",
+			"details": "https://github.com/xnny/RememberScroll",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RememberSyntax",
 			"details": "https://github.com/Suor/RememberSyntax",
 			"labels": ["syntax", "utilities"],

@@ -286,6 +286,18 @@
 			]
 		},
 		{
+			"name": "Kilohinta",
+			"details": "https://github.com/kahvitarjous/Kilohinta-sublime",
+			"homepage": "https://kahvitarjous.com/kahvin-kilohinta/",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Kimbie Color Scheme",
 			"details": "https://github.com/idleberg/Kimbie.tmTheme",
 			"labels": ["color scheme"],

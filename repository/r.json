@@ -1122,6 +1122,17 @@
 			]
 		},
 		{
+			"name": "RememberScroll",
+			"details": "https://github.com/xnny/RememberScroll",
+			"labels": ["utilities"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RememberSyntax",
 			"details": "https://github.com/Suor/RememberSyntax",
 			"labels": ["syntax", "utilities"],
@@ -2004,6 +2015,18 @@
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
+				}
+			]
+		},
+		{
+			"name": "Rosewood Theme",
+			"details": "https://github.com/Rosewood-Theme/rosewood-theme-sublime",
+			"author": "Kate Salesin",
+			"labels": ["color scheme", "theme", "dark", "light"],
+			"releases": [
+				{
+					"sublime_text": ">=3153",
+					"tags": true
 				}
 			]
 		},

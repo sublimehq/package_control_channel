@@ -1654,6 +1654,18 @@
 			]
 		},
 		{
+			"name": "RewuuFeedbackForms",
+			"details": "https://github.com/madashti23/rewuu-sublime-package",
+			"homepage": "https://rewuu.com",
+			"labels": ["feedback", "forms"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "REXX",
 			"details": "https://github.com/mblocker/rexx-sublime",
 			"labels": ["language syntax"],

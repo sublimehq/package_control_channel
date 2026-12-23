@@ -1160,7 +1160,7 @@
 			]
 		},
 		{
-			"name": "Blood Syntax",
+			"name": "Blood",
 			"details": "https://github.com/c17r/sublime-blood",
 			"labels": ["language syntax"],
 			"releases": [

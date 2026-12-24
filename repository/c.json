@@ -579,6 +579,16 @@
 			]
 		},
 		{
+			"name": "Cellar",
+			"details": "https://github.com/henrii77/Cellar",
+			"releases": [
+				{
+					"sublime_text": ">=4215",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Center Comment",
 			"details": "https://github.com/coder-mike/sublime-center-comment",
 			"releases": [

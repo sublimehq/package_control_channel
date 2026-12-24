@@ -328,6 +328,17 @@
 			]
 		},
 		{
+			"name": "WhatsApp Formatting",
+			"details": "https://github.com/arabybot/whatsapp-formatting",
+			"labels": ["markdown", "language syntax", "text manipulation"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/matiaspub/WheelChanger",
 			"releases": [
 				{

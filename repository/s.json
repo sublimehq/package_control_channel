@@ -2360,6 +2360,17 @@
 			]
 		},
 		{
+			"name": "Slashtype",
+			"details": "https://github.com/founden-bot/slashtype-sublime",
+			"labels": ["snippets", "text expansion"],
+			"releases": [
+				{
+					"sublime_text": ">=3124",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Slate",
 			"details": "https://github.com/kvs/ST2Slate",
 			"labels": ["language syntax"],

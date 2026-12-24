@@ -5958,6 +5958,17 @@
 			]
 		},
 		{
+			"name": "SymbolPanel",
+			"details": "https://github.com/cooperpham/sublime-symbol-panel",
+			"labels": ["code navigation"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Symbols",
 			"details": "https://github.com/ziishaned/sublime-text-symbols",
 			"labels": ["theme", "file", "icons"],

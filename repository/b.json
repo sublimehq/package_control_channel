@@ -1160,6 +1160,17 @@
 			]
 		},
 		{
+			"name": "Blood",
+			"details": "https://github.com/c17r/sublime-blood",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Blossom Theme",
 			"details": "https://github.com/BlossomTheme/Sublime-Text",
 			"labels": ["color scheme", "theme"],

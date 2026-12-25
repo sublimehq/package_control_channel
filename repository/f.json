@@ -491,6 +491,17 @@
 			]
 		},
 		{
+			"name": "Fides",
+			"details": "https://github.com/pledgeandgrow/sublime-fides",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"details": "https://github.com/nerdo/fido",
 			"releases": [
 				{

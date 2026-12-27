@@ -897,6 +897,17 @@
 			]
 		},
 		{
+			"name": "BIRD",
+			"details": "https://github.com/bird-chinese-community/BIRD.sublime",
+			"labels": ["language syntax", "networking"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Bison",
 			"details": "https://codeberg.org/ISSOtm/sublime-Bison",
 			"labels": ["bison", "language syntax", "yacc"],

@@ -79,6 +79,17 @@
 			]
 		},
 		{
+			"name": "GAQL",
+			"details": "https://github.com/MeetAdmiral/sublime-gaql",
+			"labels": ["language syntax", "auto-complete", "linting"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "GAS-x86 (or x64) highlighting scheme",
 			"details": "https://github.com/calculuswhiz/Assembly-Syntax-Definition",
 			"labels": ["language syntax", "x86", "x64", "x86_64", "at&t", "gas"],

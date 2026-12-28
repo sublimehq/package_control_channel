@@ -799,6 +799,18 @@
 			]
 		},
 		{
+			"name": "ReceiptEdit",
+			"details": "https://github.com/receiptedit/receiptedit-sublime",
+			"homepage": "https://receiptedit.com",
+			"labels": ["snippets", "api", "sales tax", "receipt", "invoice"],
+			"releases": [
+				{
+					"sublime_text": ">=4050",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RecentActiveFiles",
 			"details": "https://github.com/jugyo/SublimeRecentActiveFiles",
 			"releases": [

@@ -1383,6 +1383,17 @@
 			]
 		},
 		{
+			"name": "DNS Zone Check",
+			"details": "https://github.com/arabyhost/dns-zone-check",
+			"labels": ["linting", "dns", "email"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "DobDark Color Scheme",
 			"details": "https://github.com/charlesroper/DobDark-Theme",
 			"labels": ["color scheme"],

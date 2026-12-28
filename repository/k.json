@@ -68,6 +68,18 @@
 			]
 		},
 		{
+			"name": "Kavel",
+			"details": "https://github.com/CodeByJJ/sublime-kavel",
+			"homepage": "https://www.kavel.ai/",
+			"labels": ["ai", "video", "openapi", "mcp", "snippets"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Kconfig Syntax Highlight",
 			"details": "https://github.com/fallrisk/Kconfig-Highlighter",
 			"labels": ["kconfig", "language syntax", "kernel config"],

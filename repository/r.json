@@ -839,6 +839,16 @@
 			]
 		},
 		{
+			"name": "Record Width",
+			"details": "https://github.com/poyeshsoftware/record-width-sublime",
+			"releases": [
+				{
+					"sublime_text": ">=4050",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Red",
 			"details": "https://github.com/Oldes/Sublime-Red",
 			"labels": ["language syntax"],

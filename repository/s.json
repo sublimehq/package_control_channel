@@ -5454,6 +5454,7 @@
 		{
 			"name": "SupaBird",
 			"details": "https://github.com/Farid18baku/sublime-supabird",
+			"labels": ["productivity", "publishing", "twitter", "writing"],
 			"releases": [
 				{
 					"sublime_text": ">=4050",

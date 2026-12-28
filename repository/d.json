@@ -314,18 +314,7 @@
 		},
 		{
 			"details": "https://github.com/Jawuilp/DataCrag",
-			"labels": [
-				"sql",
-				"sqlite",
-				"database",
-				"json",
-				"csv",
-				"tsv",
-				"formatter",
-				"pretty",
-				"rainbow",
-				"data"
-			],
+			"labels": ["sql", "sqlite", "database", "json", "csv", "tsv", "formatter", "pretty", "data"],
 			"releases": [
 				{
 					"sublime_text": ">=4000",

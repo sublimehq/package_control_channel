@@ -14,7 +14,10 @@
 		{
 			"name": "YAML Nav",
 			"details": "https://github.com/ddiachkov/sublime-yaml-nav",
-			"labels": ["language syntax", "yaml"],
+			"labels": [
+				"language syntax",
+				"yaml"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -25,7 +28,10 @@
 		{
 			"name": "YAMLMacros",
 			"details": "https://github.com/Thom1729/YAML-Macros",
-			"labels": ["language syntax", "yaml"],
+			"labels": [
+				"language syntax",
+				"yaml"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -36,7 +42,12 @@
 		{
 			"name": "YamlToJson",
 			"details": "https://github.com/dannysummerlin/YamlToJson",
-			"labels": ["convert", "converter", "yaml", "json"],
+			"labels": [
+				"convert",
+				"converter",
+				"yaml",
+				"json"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -47,7 +58,10 @@
 		{
 			"name": "YandexTranslate",
 			"details": "https://github.com/pafnuty/sublime-yandex-translate",
-			"labels": ["translate", "yandex"],
+			"labels": [
+				"translate",
+				"yandex"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -58,7 +72,12 @@
 		{
 			"name": "YandexWiki",
 			"details": "https://github.com/anton-rudeshko/sublime-yandex-wiki",
-			"labels": ["yandex", "wiki", "language syntax", "color scheme"],
+			"labels": [
+				"yandex",
+				"wiki",
+				"language syntax",
+				"color scheme"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3092",
@@ -69,7 +88,10 @@
 		{
 			"name": "Yang Syntax Highlighting",
 			"details": "https://github.com/apackeer/sublime-yang-syntax",
-			"labels": ["language syntax", "yang"],
+			"labels": [
+				"language syntax",
+				"yang"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -78,9 +100,29 @@
 			]
 		},
 		{
+			"name": "Yap Dictation",
+			"details": "https://github.com/founden-bot/yap-sublime",
+			"labels": [
+				"dictation",
+				"voice",
+				"speech-to-text",
+				"productivity"
+			],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Yara Rule Syntax",
 			"details": "https://github.com/nyx0/YaraSyntax",
-			"labels": ["language syntax", "snippets", "yara"],
+			"labels": [
+				"language syntax",
+				"snippets",
+				"yara"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3084",
@@ -111,7 +153,11 @@
 		{
 			"name": "yasi-indenter",
 			"details": "https://github.com/nkmathew/sublime-yasi",
-			"labels": ["formatting", "indentation", "lisp"],
+			"labels": [
+				"formatting",
+				"indentation",
+				"lisp"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -122,7 +168,13 @@
 		{
 			"name": "YASMJinja2",
 			"details": "https://github.com/m-messiah/yasm-jinja2",
-			"labels": ["formatting", "language syntax", "yasm", "jinja2", "yandex"],
+			"labels": [
+				"formatting",
+				"language syntax",
+				"yasm",
+				"jinja2",
+				"yandex"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -133,7 +185,9 @@
 		{
 			"name": "Yate",
 			"details": "https://github.com/mctep/yate-textmate",
-			"labels": ["language syntax"],
+			"labels": [
+				"language syntax"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -144,7 +198,10 @@
 		{
 			"name": "YcmdCompletion",
 			"details": "https://github.com/LuckyGeck/YcmdCompletion",
-			"labels": ["auto-complete", "linting"],
+			"labels": [
+				"auto-complete",
+				"linting"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -155,7 +212,11 @@
 		{
 			"name": "Yet Another Launcher",
 			"details": "https://github.com/dahanbn/Yet-Another-Launcher",
-			"labels": ["utilities", "file open", "productivity"],
+			"labels": [
+				"utilities",
+				"file open",
+				"productivity"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -166,7 +227,9 @@
 		{
 			"name": "YetAnotherCodeSearch",
 			"details": "https://github.com/pope/SublimeYetAnotherCodeSearch",
-			"labels": ["search"],
+			"labels": [
+				"search"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -177,7 +240,9 @@
 		{
 			"name": "Yii Framework 1.1 Snippets",
 			"details": "https://github.com/david-soyez/sublime-yii-snippets",
-			"labels": ["snippets"],
+			"labels": [
+				"snippets"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -188,7 +253,9 @@
 		{
 			"name": "Yii2 Auto-complete",
 			"details": "https://github.com/udokmeci/sublime-yii2-autocomplete",
-			"labels": ["auto-complete"],
+			"labels": [
+				"auto-complete"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -199,7 +266,9 @@
 		{
 			"name": "Yii2 Snippets",
 			"details": "https://github.com/psy-man/yii2-snippets",
-			"labels": ["snippets"],
+			"labels": [
+				"snippets"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -210,7 +279,9 @@
 		{
 			"name": "Yin color scheme",
 			"details": "https://github.com/zhuoqyin/yin_colorscheme",
-			"labels": ["color scheme"],
+			"labels": [
+				"color scheme"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",
@@ -221,7 +292,9 @@
 		{
 			"name": "Yosys",
 			"details": "https://github.com/YosysHQ/Sublime-Yosys",
-			"labels": ["language syntax"],
+			"labels": [
+				"language syntax"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3092",
@@ -232,7 +305,10 @@
 		{
 			"name": "YouCompleteMe",
 			"details": "https://github.com/sublime-ycmd/sublime-ycmd",
-			"labels": ["auto-complete", "linting"],
+			"labels": [
+				"auto-complete",
+				"linting"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3000",
@@ -243,7 +319,9 @@
 		{
 			"name": "ytt",
 			"details": "https://github.com/Vasfed/sublime_ytt",
-			"labels": ["language syntax"],
+			"labels": [
+				"language syntax"
+			],
 			"releases": [
 				{
 					"sublime_text": ">=3092",
@@ -254,7 +332,10 @@
 		{
 			"name": "yUML",
 			"details": "https://github.com/cluther/sublime-yuml",
-			"labels": ["language syntax", "preview"],
+			"labels": [
+				"language syntax",
+				"preview"
+			],
 			"releases": [
 				{
 					"sublime_text": "*",

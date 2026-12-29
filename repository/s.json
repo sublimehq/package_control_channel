@@ -1771,6 +1771,18 @@
 			]
 		},
 		{
+			"name": "SidebarFavorites",
+			"details": "https://github.com/lode/sublime-sidebar-favorites",
+			"labels": ["favorite", "sidebar", "file navigation"],
+			"releases": [
+				{
+					"sublime_text": ">=4081",
+					"platforms": ["linux", "osx"],
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "SideBarHider",
 			"details": "https://github.com/akrabat/SideBarHider",
 			"releases": [

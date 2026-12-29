@@ -328,7 +328,7 @@
 			]
 		},
 		{
-			"details": "https://github.com/matiaspub/WheelChanger",
+			"name": "WhatsAppTemplateHelper", 			"details": "https://github.com/eliteflowglobal/WhatsAppTemplateHelper", 			"labels": ["whatsapp", "templates", "utilities", "productivity"], 			"releases": [ 				{ 					"sublime_text": "*", 					"tags": true 				} 			] 		}, 		{ 			"details": "https://github.com/matiaspub/WheelChanger",
 			"releases": [
 				{
 					"sublime_text": "<3000",

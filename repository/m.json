@@ -718,6 +718,18 @@
 			]
 		},
 		{
+			"name": "MarkdownFocusPreview",
+			"details": "https://github.com/dzhonline/MarkdownFocusPreview",
+			"labels": ["markdown", "md", "preview", "mermaid"],
+			"releases": [
+				{
+					"sublime_text": ">=4215",
+					"platforms": ["windows"],
+					"tags": "v"
+				}
+			]
+		},
+		{
 			"name": "MarkdownFootnotes",
 			"details": "https://github.com/classicist/MarkdownFootnotes",
 			"labels": ["markdown", "academic markdown", "footnote", "multimarkdown", "insert", "automate"],

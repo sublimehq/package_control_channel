@@ -799,6 +799,19 @@
 			]
 		},
 		{
+			"name": "ReceiptTools",
+			"details": "https://github.com/dunwar/receipt-tools-sublime",
+			"homepage": "https://buildreceipt.com/blank-receipt-template",
+			"author": "Jimmy",
+			"labels": ["receipt", "invoice", "calculator", "template"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "RecentActiveFiles",
 			"details": "https://github.com/jugyo/SublimeRecentActiveFiles",
 			"releases": [

@@ -1396,6 +1396,17 @@
 			]
 		},
 		{
+			"name": "Flynt Color Scheme",
+			"details": "https://github.com/flynt-theme/flynt-sublime",
+			"labels": ["color scheme"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Fmt",
 			"details": "https://github.com/mitranim/sublime-fmt",
 			"releases": [

@@ -89,7 +89,7 @@ def main(argv: list[str] | None = None) -> int:
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
-            "Report packages that fail with fatal 404 errors for at least "
+            "Report packages that fail with fatal 404 or 410 errors for at least "
             "a configurable number of days."
         )
     )
@@ -341,8 +341,8 @@ def collect_unreachable_packages(
         if details and details in ignored_identifiers:
             continue
 
-        fail_reason = package.get("fail_reason", "")
-        if "fatal: 404" not in fail_reason.lower():
+        fail_reason = package.get("fail_reason", "").lower()
+        if "fatal: 404" not in fail_reason and "fatal: 410" not in fail_reason:
             continue
 
         raw_failing_since = package.get("failing_since")
@@ -525,13 +525,13 @@ def render_commit_message(packages: list[UnreachablePackage]) -> str:
         package = packages[0]
         subject = f"Remove unreachable package {package.name}"
         intro = (
-            f"Remove {package.name} which responds with a 404 since "
+            f"{package.name} has been unreachable since "
             f"{format_date(package.failing_since)}."
         )
         body_lines = [intro]
     else:
         subject = "Remove unreachable packages"
-        intro = "Remove the following packages which respond with 404s."
+        intro = "The following packages are unreachable:"
         bullets = [
             f"- {package.name} [since {format_date(package.failing_since)}]"
             for package in packages
@@ -585,11 +585,11 @@ def render_pr_title(packages: list[UnreachablePackage]) -> str:
 
 def render_pr_body(packages: list[UnreachablePackage]) -> str:
     if len(packages) == 1:
-        subject = "The following package responds with a 404:"
+        subject = "The following package is unreachable:"
         status_line = "You can check the current [status](https://packagecontrol.github.io/thecrawl/status/)."
         outro = "This PR removes the package from the registry."
     else:
-        subject = "The following packages respond with 404s:"
+        subject = "The following packages are unreachable:"
         status_line = "You can check their current [status](https://packagecontrol.github.io/thecrawl/status/)."
         outro = "This PR removes the packages from the registry."
 

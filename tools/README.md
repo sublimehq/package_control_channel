@@ -23,8 +23,8 @@ uv run -m tools.format_package_control_channel ./repository --check
 
 ## `report_404_packages.py`
 
-Finds packages in a crawler `workspace.json` that fail with `fatal: 404`
-for at least --min-age days (default: 21) and report them.
+Finds packages in a crawler `workspace.json` that fail with `fatal: 404` or
+`fatal: 410` for at least --min-age days (default: 21) and reports them.
 
 If --commit is set, it actually removes the packages from the repository and
 creates a commit.

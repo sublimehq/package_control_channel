@@ -36,7 +36,7 @@ def test_collect_unreachable_packages_filters_by_source_reason_and_age():
             "Alpha": {
                 "name": "Alpha",
                 "source": "https://raw.githubusercontent.com/wbond/package_control_channel/refs/heads/master/repository.json",
-                "fail_reason": "fatal: 404 Could not resolve repository",
+                "fail_reason": "fatal: 410 Gone",
                 "failing_since": "2026-03-20T00:00:00Z",
             },
             "TooYoung": {
@@ -383,7 +383,7 @@ def test_render_commit_message_supports_singular_and_plural():
         """\
         Remove unreachable package KarmaRunner
 
-        Remove KarmaRunner which responds with a 404 since 2026-03-21.
+        KarmaRunner has been unreachable since 2026-03-21.
         """
     )
 
@@ -392,7 +392,7 @@ def test_render_commit_message_supports_singular_and_plural():
         """\
         Remove unreachable packages
 
-        Remove the following packages which respond with 404s.
+        The following packages are unreachable:
 
         - KarmaRunner [since 2026-03-21]
         - LazyTimeTracker [since 2026-03-28]
@@ -459,7 +459,7 @@ def test_render_pr_title_and_body_support_singular_and_plural():
         """\
         Hi, thecrawl bot here! 👋
 
-        The following package responds with a 404:
+        The following package is unreachable:
 
         - **testify** [since 2026-02-28; 7 weeks]
 
@@ -473,7 +473,7 @@ def test_render_pr_title_and_body_support_singular_and_plural():
         """\
         Hi, thecrawl bot here! 👋
 
-        The following packages respond with 404s:
+        The following packages are unreachable:
 
         - **testify** [since 2026-02-28; 7 weeks]
         - **KarmaRunner** [since 2026-03-21; 4 weeks]
@@ -503,7 +503,7 @@ def test_write_pr_message_files_writes_expected_files(tmp_path):
         """\
         Hi, thecrawl bot here! 👋
 
-        The following package responds with a 404:
+        The following package is unreachable:
 
         - **testify** [since 2026-02-28; 7 weeks]
 

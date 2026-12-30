@@ -79,7 +79,7 @@ jobs:
           git config user.name "thecrawl bot"
           git config user.email "noreply@packagecontrol.io"
 
-      - name: Run 404 package report
+      - name: Report unreachable packages
         id: report
         if: steps.cadence.outputs.run_report == 'true'
         run: |

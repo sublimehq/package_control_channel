@@ -785,19 +785,6 @@
 			]
 		},
 		{
-			"name": "termX",
-			"homepage": "https://malinowski.be/termX",
-			"details": "https://github.com/afterdesign/termX",
-			"labels": ["terminal"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"platforms": ["osx", "osx-x64"],
-					"tags": true
-				}
-			]
-		},
-		{
 			"details": "https://github.com/ternjs/tern_for_sublime",
 			"releases": [
 				{

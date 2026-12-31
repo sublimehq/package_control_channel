@@ -1392,6 +1392,19 @@
 			]
 		},
 		{
+			"name": "LivePhotoTools",
+			"details": "https://github.com/dunwar/livephoto-tools-sublime",
+			"homepage": "https://livephotopro.com/video-to-live-photo",
+			"author": "Jimmy",
+			"labels": ["live photo", "ios", "metadata", "image"],
+			"releases": [
+				{
+					"sublime_text": ">=3000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "LiveReload",
 			"details": "https://github.com/aik099/LiveReload-sublimetext4",
 			"releases": [

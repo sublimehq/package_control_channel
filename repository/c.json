@@ -4453,6 +4453,18 @@
 			]
 		},
 		{
+			"name": "Crypto Address Validator",
+			"details": "https://github.com/naonao7k7k-cloud/sublime-crypto-address-check",
+			"homepage": "https://veerswap.com/guides/wrong-network",
+			"labels": ["crypto", "blockchain", "validation"],
+			"releases": [
+				{
+					"sublime_text": "*",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Crystal",
 			"details": "https://github.com/crystal-lang-tools/sublime-crystal",
 			"labels": ["crystal", "language syntax"],

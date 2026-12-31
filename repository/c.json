@@ -5195,6 +5195,17 @@
 			]
 		},
 		{
+			"name": "CWR",
+			"details": "https://github.com/seabass/sublime-text-cwr",
+			"labels": ["language syntax", "cwr"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Cycle Setting",
 			"details": "https://github.com/jmm/Sublime-Text-Cycle-Setting/tree/package-control",
 			"releases": [

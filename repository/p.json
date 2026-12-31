@@ -2860,6 +2860,17 @@
 			]
 		},
 		{
+			"name": "Protobuf Text Format Highlighting",
+			"details": "https://github.com/babelthuap/sublime-textproto",
+			"labels": ["language syntax"],
+			"releases": [
+				{
+					"sublime_text": ">=4075",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "ProtoBufCodeFormatter",
 			"details": "https://github.com/DirkBrand/ProtoBufCodeFormatter_Sublime",
 			"labels": ["formatting"],

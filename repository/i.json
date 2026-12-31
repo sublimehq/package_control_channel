@@ -791,6 +791,17 @@
 			]
 		},
 		{
+			"name": "InlineGitBlame",
+			"details": "https://github.com/qiref/InlineGitBlame",
+			"labels": ["git", "blame", "diff"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "InlineOutline",
 			"details": "https://github.com/kaste/InlineOutline",
 			"releases": [

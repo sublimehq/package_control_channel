@@ -394,6 +394,17 @@
 			]
 		},
 		{
+			"name": "Knurl Color Scheme",
+			"details": "https://github.com/knurl-theme/sublime",
+			"labels": ["color scheme", "dark", "light"],
+			"releases": [
+				{
+					"sublime_text": ">=3149",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Koala",
 			"details": "https://github.com/magneto538/Koala",
 			"releases": [

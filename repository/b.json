@@ -1446,6 +1446,17 @@
 			]
 		},
 		{
+			"name": "BracketDepth",
+			"details": "https://github.com/kheremos/sublime-bracket-depth",
+			"labels": ["brackets", "color scheme"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "BracketFlasher",
 			"details": "https://github.com/jaytiar/SublimeBracketFlasher",
 			"labels": ["brackets"],

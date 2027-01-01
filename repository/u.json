@@ -362,6 +362,17 @@
 			]
 		},
 		{
+			"name": "UniRate",
+			"details": "https://github.com/UniRate-API/sublime-unirate",
+			"labels": ["utilities", "text manipulation"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Unit Test File Toggler",
 			"details": "https://github.com/mjj2000/SublimeUnitTestFileToggler",
 			"releases": [

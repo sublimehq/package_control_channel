@@ -367,6 +367,18 @@
 			]
 		},
 		{
+			"name": "TailwindSuggest",
+			"details": "https://github.com/licuti/TailwindSuggest",
+			"author": "licuti",
+			"labels": ["css", "tailwind", "auto-complete", "color"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Takana",
 			"details": "https://github.com/mechio/takana-sublime",
 			"releases": [

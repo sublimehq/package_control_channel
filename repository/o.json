@@ -238,6 +238,17 @@
 			]
 		},
 		{
+			"name": "Official Exchange Rates",
+			"details": "https://github.com/AllRates-Today/sublime-official-exchange-rates",
+			"labels": ["currency", "exchange rates", "converter", "finance"],
+			"releases": [
+				{
+					"sublime_text": ">=4000",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Ogre Scripts Highlighting",
 			"details": "https://github.com/TheSHEEEP/ST-OgreScripts",
 			"labels": ["language syntax"],

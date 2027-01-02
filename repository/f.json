@@ -1102,6 +1102,17 @@
 			]
 		},
 		{
+			"name": "Fission",
+			"details": "https://github.com/fission-systems/sublime-fission",
+			"labels": ["binary", "disassembler", "decompiler", "c"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Fix Mac Path",
 			"details": "https://github.com/int3h/SublimeFixMacPath",
 			"labels": ["terminal", "repl"],

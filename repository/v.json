@@ -196,6 +196,17 @@
 			]
 		},
 		{
+			"name": "VelocityBids RFP Disqualifier",
+			"details": "https://github.com/deep-velocity/sublime-rfp-disqualifier",
+			"labels": ["search", "prose"],
+			"releases": [
+				{
+					"sublime_text": ">=4107",
+					"tags": true
+				}
+			]
+		},
+		{
 			"name": "Vento",
 			"details": "https://github.com/ventojs/sublime-vento",
 			"labels": ["vento", "language syntax", "snippets"],

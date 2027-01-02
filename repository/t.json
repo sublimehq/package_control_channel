@@ -369,7 +369,6 @@
 		{
 			"name": "TailwindSuggest",
 			"details": "https://github.com/licuti/TailwindSuggest",
-			"author": "licuti",
 			"labels": ["css", "tailwind", "auto-complete", "color"],
 			"releases": [
 				{

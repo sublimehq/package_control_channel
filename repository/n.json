@@ -1330,17 +1330,6 @@
 			]
 		},
 		{
-			"name": "NSOA",
-			"details": "https://bitbucket.org/rmorrissey23/sublime-nsoa-user-scripting",
-			"labels": ["auto-complete", "language syntax", "snippets"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "NuGet",
 			"details": "https://github.com/idleberg/sublime-nuget",
 			"labels": ["completions", "language syntax", "snippets"],

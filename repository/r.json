@@ -496,17 +496,6 @@
 			]
 		},
 		{
-			"name": "RDate Editor",
-			"details": "https://bitbucket.org/SergeyEg/date-editor",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"platforms": ["windows"],
-					"tags": true
-				}
-			]
-		},
-		{
 			"details": "https://github.com/jamesfzhang/rdio",
 			"releases": [
 				{

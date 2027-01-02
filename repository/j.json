@@ -1226,16 +1226,6 @@
 			]
 		},
 		{
-			"details": "https://bitbucket.org/hmml/jsonlint",
-			"labels": ["linting", "json"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "jsonnet syntax",
 			"details": "https://github.com/gburiola/sublime-jsonnet-syntax",
 			"labels": ["jsonnet", "language syntax"],

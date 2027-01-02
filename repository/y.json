@@ -89,16 +89,6 @@
 			]
 		},
 		{
-			"name": "yardgen",
-			"details": "https://bitbucket.org/fappelman/yardgen",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "yardoc",
 			"details": "https://github.com/revathskumar/sublime-yardoc",
 			"releases": [

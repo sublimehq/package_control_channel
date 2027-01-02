@@ -1307,16 +1307,6 @@
 			]
 		},
 		{
-			"name": "ESOLua",
-			"details": "https://bitbucket.org/Cpsgames/sublime-3-esolua",
-			"releases": [
-				{
-					"sublime_text": ">=3000",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "ESP (EcmaScript Pages) Edit Mode",
 			"details": "https://github.com/balazstth/subl-esp",
 			"labels": ["language syntax"],

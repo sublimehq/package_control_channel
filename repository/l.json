@@ -899,16 +899,6 @@
 			]
 		},
 		{
-			"name": "lessc",
-			"details": "https://github.com/Shimmi/Lessc-Sublime",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "lessy",
 			"details": "https://github.com/FabioFuschi-SNK/lessy-sublimeplugin",
 			"releases": [

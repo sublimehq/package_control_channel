@@ -13,17 +13,6 @@
 			]
 		},
 		{
-			"name": "SabeNight",
-			"details": "https://github.com/SabeDoesThings/SabeNight",
-			"labels": ["color scheme", "dark"],
-			"releases": [
-				{
-					"sublime_text": ">=4200",
-					"tags": true
-				}
-			]
-		},
-		{
 			"details": "https://github.com/ayonix/sablecc-syntax",
 			"labels": ["language syntax"],
 			"releases": [
@@ -2652,15 +2641,6 @@
 			]
 		},
 		{
-			"details": "https://bitbucket.org/do/smartmovetotheeol",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "SmartNewWindow",
 			"details": "https://github.com/maliayas/SublimeText_SmartNewWindow",
 			"labels": ["window", "workspace", "project", "sidebar"],
@@ -3237,16 +3217,6 @@
 				{
 					"sublime_text": "*",
 					"tags": true
-				}
-			]
-		},
-		{
-			"name": "SourceTree",
-			"details": "https://bitbucket.org/PhillSparks/sublimesourcetree",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
 				}
 			]
 		},

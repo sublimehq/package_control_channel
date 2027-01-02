@@ -995,16 +995,6 @@
 			]
 		},
 		{
-			"name": "International Keymap",
-			"details": "https://bitbucket.org/hxss/internationalkeymap",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Internet Search",
 			"details": "https://github.com/krasun/SublimeInternetSearch",
 			"releases": [

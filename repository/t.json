@@ -675,16 +675,6 @@
 			]
 		},
 		{
-			"name": "Tera Term Language",
-			"details": "https://bitbucket.org/tkyjhr/st_teraterm",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Term Presenter",
 			"details": "https://github.com/fd/term-presenter-sublime",
 			"labels": ["language syntax"],
@@ -904,15 +894,6 @@
 				{
 					"sublime_text": "*",
 					"tags": true
-				}
-			]
-		},
-		{
-			"details": "https://github.com/CraigWilliams/TestChooser",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
 				}
 			]
 		},

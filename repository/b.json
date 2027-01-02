@@ -581,17 +581,6 @@
 			]
 		},
 		{
-			"name": "Better Build System",
-			"details": "https://bitbucket.org/iamart/better-build-system",
-			"labels": ["build system"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Better Close Window",
 			"details": "https://github.com/mreq/sublime-better-close-window",
 			"labels": ["commands"],

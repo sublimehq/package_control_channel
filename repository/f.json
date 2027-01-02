@@ -931,16 +931,6 @@
 			]
 		},
 		{
-			"name": "Find Yaml Anchor",
-			"details": "https://bitbucket.org/talkerbox/findyamlanchor",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "Find++",
 			"details": "https://github.com/twolfson/FindPlusPlus",
 			"labels": ["file navigation", "search"],

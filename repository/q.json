@@ -269,16 +269,6 @@
 			]
 		},
 		{
-			"name": "QuickLinks",
-			"details": "https://bitbucket.org/sigzegv/quicklinks",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "QuickOpen",
 			"details": "https://github.com/zsytssk/QuickOpen",
 			"releases": [
@@ -314,26 +304,6 @@
 				{
 					"sublime_text": "<3000",
 					"branch": "master"
-				}
-			]
-		},
-		{
-			"name": "QuickRef Command Lookup",
-			"details": "https://bitbucket.org/rablador/quickref",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "develop"
-				}
-			]
-		},
-		{
-			"name": "QuickReplaceAtCursor",
-			"details": "https://bitbucket.org/JorisL/quickreplaceatcursor",
-			"releases": [
-				{
-					"sublime_text": ">=3000",
-					"tags": true
 				}
 			]
 		},

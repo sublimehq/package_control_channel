@@ -421,16 +421,6 @@
 			]
 		},
 		{
-			"name": "WhoCalled Function Finder",
-			"details": "https://bitbucket.org/rablador/whocalled",
-			"releases": [
-				{
-					"sublime_text": "*",
-					"branch": "develop"
-				}
-			]
-		},
-		{
 			"name": "WhooshSearch",
 			"details": "https://github.com/rokartnaz/WhooshSearch",
 			"releases": [

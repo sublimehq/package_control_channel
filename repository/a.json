@@ -466,16 +466,6 @@
 			]
 		},
 		{
-			"name": "Affixify",
-			"details": "https://bitbucket.org/jroundill/affixify",
-			"releases": [
-				{
-					"sublime_text": "<3000",
-					"branch": "master"
-				}
-			]
-		},
-		{
 			"name": "AGC Assembly",
 			"details": "https://github.com/jimlawton/AGC-Assembly",
 			"labels": ["language syntax"],
@@ -2123,17 +2113,6 @@
 			"name": "Asterisk Config",
 			"details": "https://github.com/pnlarsson/SublimeAsteriskConfig",
 			"labels": ["language syntax"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
-			"name": "Asterisk Extended Language",
-			"details": "https://github.com/shakvaal/AEL_syntax",
-			"labels": ["language syntax", "asterisk", "ael"],
 			"releases": [
 				{
 					"sublime_text": "*",

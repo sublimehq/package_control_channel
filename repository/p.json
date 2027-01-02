@@ -1348,17 +1348,6 @@
 			]
 		},
 		{
-			"name": "PhpCodeGen",
-			"details": "https://bitbucket.org/bteryek/phpcodegen",
-			"labels": ["code generation", "formatting", "snippets", "text manipulation", "php", "docblock"],
-			"releases": [
-				{
-					"sublime_text": "*",
-					"tags": true
-				}
-			]
-		},
-		{
 			"name": "PhpConnector",
 			"details": "https://github.com/chigix/sublime-php-connector",
 			"labels": ["php", "plugin", "develop"],
